@@ -1,1 +1,1 @@
-Wireframe
+![Wireframe](https://github.com/Melonnie13/BeMyReader/blob/main/app/dbSchema/wireFrame.png)
