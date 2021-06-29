@@ -41,7 +41,8 @@
 
 - `/login` Renders a login form
 - `/signup` Renders a signup form
-- `/users/:id` Renders a specific user page
+- `/users/vision_impaired/:id` Renders a specific vision-impaired user page
+- `/users/sighted/:id` Renders a specific sighted user page
 
 ### Recordings routes
 
