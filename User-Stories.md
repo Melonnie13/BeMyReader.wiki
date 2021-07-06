@@ -47,9 +47,9 @@
 
 - As a logged in user I want to be able to listen to recordings that have been posted to the website.
   - When I am on the home page:
-    - I can click a button labeled "Listen" that will take me to a "Recent Recordings" feed of the most recently posted recordings.
+    - I can click a button labeled "Listen" that will take me to an "Alphabetical Recordings" feed of recordings listed alphabetically.
       - So that I can listen to and comment on the recordings posted by other users.
-- As a logged in user, I can listen to a recording and see the associated comments. I can do this by clicking on the title of a recording on either the "Recent Recordings" page, the user page, or the audio player page. Upon clicking the button I am redirected to that recording's page.
+- As a logged in user, I can listen to a recording and see the associated comments. I can do this by clicking on the title of a recording on either the "Alphabetical Recordings" page, the user page, or the audio player page. Upon clicking the button I am redirected to that recording's page.
   - So that I can read other user's comments and add my own - as an authenticated user.
 - When I am on an individual recording's page, I can listen to that recording, as well as favorite it, or delete it by clicking the relevant buttons.
 
